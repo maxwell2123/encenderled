@@ -13,8 +13,8 @@ Explain how your project works
 
 ## How to test
 
-Explain how to use your project
+encender un led mediante un boton pulsador 
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+se agrega un boton pulsador a la entrada a1, y un led a la salida 01 
