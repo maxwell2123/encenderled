@@ -13,8 +13,8 @@ Explain how your project works
 
 ## How to test
 
-encender un led mediante un boton pulsador 
+"encender un led mediante un boton pulsador" 
 
 ## External hardware
 
-se agrega un boton pulsador a la entrada a1, y un led a la salida 01 
+"se agrega un boton pulsador a la entrada a1, y un led a la salida 01" 
