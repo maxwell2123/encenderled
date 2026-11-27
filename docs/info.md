@@ -13,8 +13,7 @@ Explain how your project works
 
 ## How to test
 
-"encender un led mediante un boton pulsador" 
-
+turn on an LED using a push button
 ## External hardware
 
-"se agrega un boton pulsador a la entrada a1, y un led a la salida 01" 
+A push button is added to input A1, and an LED to output O1.
