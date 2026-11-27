@@ -13,7 +13,7 @@ Explain how your project works
 
 ## How to test
 
-turn on an LED using a push button
+turn on an two LED using a push button
 ## External hardware
 
 A push button is added to input A1, and an LED to output O1.
